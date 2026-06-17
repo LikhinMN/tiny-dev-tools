@@ -21,13 +21,13 @@ Use them in the browser, clone them locally, or extend them as building blocks i
 | 🔍 Pretty JSON  | Prettify and explore JSON in a tree view.           | JSON              | [Get it here](./pretty-json.html)     |
 | 📝 ReadMark     | Markdown editor with live preview and templates.    | Markdown          | [Get it here](./markdown-editor.html) |
 | 📡 JWT Decoder  | Decode and inspect JWT tokens with details.         | Encoder/Decoder   | [Get it here](./jwt-decoder.html)     |
+| 📝 Regex Tester | Test, validate, and explore your regular expressions.| Regex             | [Get it here](./Regex/regex-tester.html) |
 
 
 ## 🛣️ Planned Tools
 
 We're just getting started! Some ideas in the pipeline:
 
-- 📝 Regex Tester (pattern + test string)
 - 🔄 Text Case Converter (camelCase, snake_case, Title Case)
 - 🧮 UUID / Hash Generator
 - ⚖️ Text Diff Viewer
